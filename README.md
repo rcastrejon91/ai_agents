@@ -23,3 +23,9 @@ git clone https://github.com/rcastrejon91/ai_agents.git
 cd ai_agents
 pip install -r requirements.txt
 ```
+
+## Contact
+
+Have a project or collaboration in mind? [Contact Ricardo](https://github.com/rcastrejon91/aitaskflo-platform/issues/new?template=project-inquiry.yml). GitHub sign-in is required, and inquiries are public; keep the first message to a non-sensitive project summary.
+
+[Explore more projects](https://github.com/rcastrejon91/aitaskflo-platform)
